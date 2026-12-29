@@ -132,6 +132,30 @@ npm test
 
 ***
 
+## 5. Domande Frequenti (FAQ Legale e Tecnica in Italia)
+
+### 1. Cosa prevedono il D.Lgs. 196/2003 (Art. 122) e le Linee guida del Garante Privacy del 10 giugno 2021?
+
+Impongono il blocco preventivo di tutti i cookie e strumenti di tracciamento non tecnici prima del consenso espresso dell’utente. Dichiarare `denied` prima di GTM impedisce qualsiasi attivazione anticipata.
+
+### 2. Perché il runtime conserva la scelta per 180 giorni (6 mesi)?
+
+Le Linee guida del Garante Privacy prevedono che la scelta dell’utente venga registrata per non riproporre il banner prima che siano trascorsi almeno 6 mesi (`DEFAULT_TTL_DAYS = 180`), salvo modifiche sostanziali.
+
+### 3. Lo scrolling della pagina può essere considerato valido come consenso?
+
+No. Il Garante Privacy vieta lo scrolling implicito e i cookie wall senza alternativa equa. Il banner deve offrire un comando di chiusura/rifiuto (es. X) equivalente all’accettazione prima di invocare `window.tavardtUpdateConsent(...)`.
+
+### 4. Come vengono bloccati i pixel di terze parti come Meta, TikTok o Clarity?
+
+Inserendo `type="text/plain" data-tavardt-consent="marketing"` sul tag `<script>`. L’auditor CLI segnala automaticamente qualsiasi pixel esposto nell’HTML iniziale senza blocco preventivo.
+
+### 5. Come verificare la conformità tecnica di un sito italiano prima del rilascio?
+
+Esegui `npx @tavardt-it/consent-mode-v2-framework https://tuo-sito.it --strict` oppure integra la GitHub Action nella pipeline CI/CD.
+
+***
+
 ## Link Utili
 
 * **Validatore Web Gratuito (Browser):** https://tools.tavardt.com/it/validatore-consent-mode-v2-gdpr/
