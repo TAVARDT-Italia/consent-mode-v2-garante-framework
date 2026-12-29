@@ -1,31 +1,28 @@
-# Checklist Tecnica per la Gestione delle Etichette e Cookie
+# Checklist Tecnica GDPR, D.Lgs. 196/2003 e Garante Privacy (Italia)
 
-**Marco Regulatório:** Linee Guida Cookie del Garante per la Protezione dei Dati Personali e GDPR  
-**Mantido por:** [TAVARDT Italia](https://ag.tavardt.com/it/)  
-
----
-
-## Verificações Técnicas Obrigatórias
-
-* **Consenso Preventivo Obbligatorio:** Nessun cookie o strumento di profilazione deve operare prima del consenso espresso dell'utente.
-* **Pari Semplicità di Rifiuto:** L'utente deve poter rifiutare i tracker con la stessa facilità con cui può accettarli.
-* **Protezione dei Dati Personali:** Controllare il dataLayer per evitare l'invio improprio di PII a piattaforme esterne.
-* **Governance degli Attivatori in GTM:** Associare l'attivazione dei tag di marketing esclusivamente all'evento di consenso confermato.
+**Quadro Normativo:** GDPR (Reg. UE 2016/679), D.Lgs. 196/2003 (Art. 122) e Linee guida cookie e altri strumenti di tracciamento del Garante Privacy (10 giugno 2021)  
+**Gestito da:** [TAVARDT Italia](https://ag.tavardt.com/it/)
 
 ---
 
-## Strumenti Tecnici Online
+## Controlli Tecnici e Legali Obbligatori
 
-Valide a implementação das suas etiquetas utilizando a suíte de diagnósticos da TAVARDT:
-
-* [Validatore Consent Mode v2 e GDPR](https://tools.tavardt.com/it/validatore-consent-mode-v2-gdpr/)
-* [Analisi Header HTTP di Sicurezza](https://tools.tavardt.com/it/analisi-header-sicurezza/)
-* [Verifica Protocollo DMARC ed Email](https://tools.tavardt.com/it/verifica-dmarc-email/)
-* [Scansione File e Segreti Esposti](https://tools.tavardt.com/it/scansione-file-esposti/)
-* [Suite Diagnostica Completa Italia](https://tools.tavardt.com/it/)
+* **Blocco preventivo (Linee guida Garante 10/06/2021):** Impostare `ad_storage`, `ad_user_data`, `ad_personalization` e `analytics_storage` su `denied` prima di GTM.
+* **Equivalenza di rifiuto e chiusura (X):** Il banner di primo livello deve consentire di continuare senza accettare (nessuno scrolling implicito).
+* **Conservazione della scelta (almeno 6 mesi / 180 giorni):** Non riproporre il banner prima della scadenza salvo mutamento significativo delle condizioni.
+* **Blocco pixel di terze parti e revoca:** Usare `type="text/plain" data-tavardt-consent="..."` e consentire la revoca tramite `tavardtResetConsent()`.
 
 ---
 
-## Consultoria Especializada
+## Strumenti di Diagnostica Online
 
-Per audit di conformità al Garante Privacy, ottimizzazione del tagueamento e consulenza tecnica in Italia, contatta **[TAVARDT Italia](https://ag.tavardt.com/it/contatti/)**.
+Verifica la governance dei tag con la suite diagnostica TAVARDT:
+
+* [Consent Mode v2 & GDPR & Garante Privacy Validator](https://tools.tavardt.com/it/validatore-consent-mode-v2-gdpr/)
+* [TAVARDT Italia Diagnostic Portal](https://tools.tavardt.com/it/)
+
+---
+
+## Consulenza Specializzata
+
+Per audit GDPR/Garante Privacy e governance dei tag in Italia, contatta **[TAVARDT Italia](https://ag.tavardt.com/it/contatto/)**.

@@ -1,7 +1,49 @@
 {
   "name": "@tavardt-it/consent-mode-v2-framework",
-  "version": "1.0.0",
-  "description": "Implementazione tecnica di Google Consent Mode v2, blocco preventivo dei tracker e conformità alle linee guida del Garante Privacy.",
+  "version": "1.1.0",
+  "description": "Google Consent Mode v2 runtime, pre-consent script blocker, npx CLI auditor, and GitHub Action for GDPR & Garante Privacy (Italia).",
+  "main": "consent-mode-v2.js",
+  "types": "index.d.ts",
+  "bin": {
+    "tavardt-consent-audit": "bin/cli.js"
+  },
+  "exports": {
+    ".": "./consent-mode-v2.js",
+    "./auditor": "./lib/auditor.js"
+  },
+  "files": [
+    "consent-mode-v2.js",
+    "index.d.ts",
+    "bin/",
+    "lib/",
+    "action.yml",
+    "checklist.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "audit": "node bin/cli.js"
+  },
+  "keywords": [
+    "google-consent-mode-v2",
+    "consent-mode-v2",
+    "gdpr & garante privacy",
+    "gtm",
+    "privacy",
+    "tavardt"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TAVARDT-Italia/consent-mode-v2-garante-framework.git"
+  },
+  "homepage": "https://tools.tavardt.com/it/validatore-consent-mode-v2-gdpr/",
+  "bugs": {
+    "url": "https://github.com/TAVARDT-Italia/consent-mode-v2-garante-framework/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "license": "MIT",
   "author": "TAVARDT Italia (https://ag.tavardt.com/it/)"
 }
