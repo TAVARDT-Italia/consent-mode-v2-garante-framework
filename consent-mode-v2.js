@@ -1,9 +1,3 @@
-/**
- * Consent Mode v2 & GDPR & Garante Privacy Framework | TAVARDT Italia
- * Technical Standard: GDPR (Reg. UE 2016/679), D.Lgs. 196/2003 (Art. 122) e Linee guida cookie e altri strumenti di tracciamento del Garante Privacy (10 giugno 2021)
- * Engineered by TAVARDT (https://ag.tavardt.com/it/)
- */
-
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) {
     module.exports = factory(root);

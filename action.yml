@@ -1,6 +1,6 @@
-name: 'TAVARDT Italia — Consent Mode v2 & GDPR & Garante Privacy Auditor'
+name: 'TAVARDT: Consent Mode v2 & GDPR & Garante Privacy Auditor'
 description: 'Audits URLs or HTML files for Google Consent Mode v2, pre-consent pixel blocking, and GDPR & Garante Privacy compliance.'
-author: 'TAVARDT Italia'
+author: 'TAVARDT'
 branding:
   icon: 'shield'
   color: 'blue'

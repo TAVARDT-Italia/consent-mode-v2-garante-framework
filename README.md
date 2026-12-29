@@ -11,7 +11,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-GDPR (Reg. UE 2016/679), D.Lgs. 196/2003 (Art. 122) e Linee guida cookie e altri strumenti di tracciamento del Garante Privacy (10 giugno 2021) — zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
+GDPR (Reg. UE 2016/679), D.Lgs. 196/2003 (Art. 122) e Linee guida cookie e altri strumenti di tracciamento del Garante Privacy (10 giugno 2021): zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
 
 ***
 
@@ -27,7 +27,7 @@ npx @tavardt-it/consent-mode-v2-framework https://ag.tavardt.com/it/
 
 ```text
 ==============================================================
-  TAVARDT Italia — Auditor Consent Mode v2 & GDPR & Garante Privacy
+  TAVARDT: Auditor Consent Mode v2 & GDPR & Garante Privacy
 ==============================================================
   Obiettivo:  https://ag.tavardt.com/it/
   Punteggio:   [####################] 100/100 (Voto A+)

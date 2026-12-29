@@ -7,7 +7,7 @@ const { auditHtml, auditUrl, formatMarkdown } = require('../lib/auditor');
 
 function printHelp() {
   console.log(`
-TAVARDT Italia — Auditor Consent Mode v2 & GDPR & Garante Privacy
+TAVARDT: Auditor Consent Mode v2 & GDPR & Garante Privacy
 
 Utilizzo:
   npx @tavardt-it/consent-mode-v2-framework <url-or-html-file> [options]
@@ -29,11 +29,11 @@ function printScorecard(report) {
   const bar = '#'.repeat(barFilled) + '-'.repeat(20 - barFilled);
   console.log('');
   console.log('==============================================================');
-  console.log('  TAVARDT Italia — Auditor Consent Mode v2 & GDPR & Garante Privacy');
+  console.log('  TAVARDT: Auditor Consent Mode v2 & GDPR & Garante Privacy');
   console.log('==============================================================');
   console.log(`  Obiettivo:  ${report.url}`);
   console.log(`  Punteggio:   [${bar}] ${report.score}/100 (Voto ${report.grade})`);
-  console.log(`  Stato:  ${report.compliant ? "CONFORME (>= 80)" : "ATTENZIONE — RISCHIO GARANTE / ADS (< 80)"}`);
+  console.log(`  Stato:  ${report.compliant ? "CONFORME (>= 80)" : "ATTENZIONE: RISCHIO GARANTE / ADS (< 80)"}`);
   console.log('--------------------------------------------------------------');
   for (const c of report.checks) {
     const badge = c.passed ? '[OK]   ' : '[FAIL] ';

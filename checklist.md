@@ -1,7 +1,7 @@
 # Checklist Tecnica GDPR, D.Lgs. 196/2003 e Garante Privacy (Italia)
 
 **Quadro Normativo:** GDPR (Reg. UE 2016/679), D.Lgs. 196/2003 (Art. 122) e Linee guida cookie e altri strumenti di tracciamento del Garante Privacy (10 giugno 2021)  
-**Gestito da:** [TAVARDT Italia](https://ag.tavardt.com/it/)
+**Gestito da:** [TAVARDT](https://ag.tavardt.com/it/)
 
 ---
 
@@ -19,10 +19,10 @@
 Verifica la governance dei tag con la suite diagnostica TAVARDT:
 
 * [Consent Mode v2 & GDPR & Garante Privacy Validator](https://tools.tavardt.com/it/validatore-consent-mode-v2-gdpr/)
-* [TAVARDT Italia Diagnostic Portal](https://tools.tavardt.com/it/)
+* [TAVARDT Diagnostic Portal](https://tools.tavardt.com/it/)
 
 ---
 
 ## Consulenza Specializzata
 
-Per audit GDPR/Garante Privacy e governance dei tag in Italia, contatta **[TAVARDT Italia](https://ag.tavardt.com/it/contatto/)**.
+Per audit GDPR/Garante Privacy e governance dei tag in Italia, contatta **[TAVARDT](https://ag.tavardt.com/it/contatto/)**.
