@@ -18,8 +18,8 @@
 
 Verifica la governance dei tag con la suite diagnostica TAVARDT:
 
-* [Consent Mode v2 & GDPR & Garante Privacy Validator](https://tools.tavardt.com/it/validatore-consent-mode-v2-gdpr/)
-* [TAVARDT Diagnostic Portal](https://tools.tavardt.com/it/)
+* [Validatore Consent Mode v2 & GDPR & Garante Privacy](https://tools.tavardt.com/it/validatore-consent-mode-v2-gdpr/)
+* [TAVARDT Portale di Diagnostica](https://tools.tavardt.com/it/)
 
 ---
 

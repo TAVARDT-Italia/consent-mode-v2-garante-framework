@@ -7,11 +7,16 @@
 # Framework Consent Mode v2 & GDPR & Garante Privacy (`@tavardt-it/consent-mode-v2-framework`)
 
 [![CI](https://github.com/TAVARDT-Italia/consent-mode-v2-garante-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/TAVARDT-Italia/consent-mode-v2-garante-framework/actions/workflows/ci.yml)
-[![TAVARDT Web Validator](https://img.shields.io/badge/TAVARDT-Web%20Validator-1e00ff.svg)](https://tools.tavardt.com/it/validatore-consent-mode-v2-gdpr/)
+[![TAVARDT Validatore Web](https://img.shields.io/badge/TAVARDT-Validatore%20Web-1e00ff.svg)](https://tools.tavardt.com/it/validatore-consent-mode-v2-gdpr/)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-GDPR (Reg. UE 2016/679), D.Lgs. 196/2003 (Art. 122) e Linee guida cookie e altri strumenti di tracciamento del Garante Privacy (10 giugno 2021): zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
+GDPR (Reg. UE 2016/679), D.Lgs. 196/2003 (Art. 122) e Linee guida cookie e altri strumenti di tracciamento del Garante Privacy (10 giugno 2021): runtime JavaScript senza dipendenze + **Auditor CLI via \`npx\`** + **GitHub Action**.
+
+## Requisiti Normativi Locali
+
+" + "
+".join(f"* {it}" for it in r['checklist_items']) + "
 
 ***
 
@@ -87,7 +92,7 @@ I pixel senza supporto nativo Consent Mode devono usare `type="text/plain"` e `d
 
 ```html
 <script type="text/plain" data-tavardt-consent="marketing">
-  fbq('init', 'YOUR_PIXEL_ID');
+  fbq('init', 'IL_TUO_PIXEL_ID');
   fbq('track', 'PageView');
 </script>
 ```

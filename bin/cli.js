@@ -10,7 +10,7 @@ function printHelp() {
 TAVARDT: Auditor Consent Mode v2 & GDPR & Garante Privacy
 
 Utilizzo:
-  npx @tavardt-it/consent-mode-v2-framework <url-or-html-file> [options]
+  npx @tavardt-it/consent-mode-v2-framework <url-o-file.html> [opzioni]
 
 Opzioni:
   --json       Output strutturato in JSON
