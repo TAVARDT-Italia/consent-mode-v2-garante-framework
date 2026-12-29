@@ -1,24 +1,24 @@
 name: 'TAVARDT: Consent Mode v2 & GDPR & Garante Privacy Auditor'
-description: 'Audits URLs or HTML files for Google Consent Mode v2, pre-consent pixel blocking, and GDPR & Garante Privacy compliance.'
+description: 'Analizza URL o HTML per Consent Mode v2, blocco pixel e conformità GDPR e Garante Privacy.'
 author: 'TAVARDT'
 branding:
   icon: 'shield'
   color: 'blue'
 inputs:
   target:
-    description: 'Production/staging URL or local HTML file path to audit'
+    description: 'URL di produzione/staging o percorso del file HTML locale da analizzare'
     required: true
   strict:
-    description: 'Fail the workflow if score is below 80'
+    description: 'Interrompi il workflow se il punteggio è inferiore a 80'
     required: false
     default: 'true'
   format:
-    description: 'Output format: scorecard, markdown, or json'
+    description: 'Formato di output: scorecard, markdown o json'
     required: false
     default: 'markdown'
 outputs:
   report:
-    description: 'Generated audit report'
+    description: 'Report generato dall'audit'
     value: ${{ steps.audit.outputs.report }}
 runs:
   using: 'composite'
