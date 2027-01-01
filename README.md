@@ -169,4 +169,4 @@ Esegui `npx @tavardt-it/consent-mode-v2-framework https://tuo-sito.it --strict` 
 
 Distribuito con Licenza MIT. Vedi [LICENSE](LICENSE).
 
-© 2027 TAVARDT.
+© 2027 TAVARDT. Tutti i diritti riservati.
